@@ -105,7 +105,8 @@
                     'empty_settings' => empty($wpdocs_options),
 					'wc_os_pg' => (isset($_GET['pg'])?esc_attr($_GET['pg']):'0'),
 					'wc_os_tab' => (isset($_GET['t'])?esc_attr($_GET['t']):'0'),
-					'all_dirs' => $dir_id_to_titles
+					'all_dirs' => $dir_id_to_titles,
+					'rename_confirm' => __('Please enter new folder name:', 'wp-docs'),
 					
 				)
 			);
