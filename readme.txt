@@ -1,13 +1,13 @@
 === WP Docs ===
 Contributors: fahadmahmood, invoicepress
-Tags: wp docs, memphis-documents-library, documents, library folders, directory
+Tags: documents, document library, file manager, folders, downloads
 License: GPL2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires at least: 5.8
 Tested up to: 7.1
-Stable tag: 2.3.6
+Stable tag: 2.3.7
 Requires PHP: 7.4
-A documents management tool for education portals.
+Organize, manage and share documents in folders with role-based access, front-end uploads and downloads.
 
 == Description ==
 
@@ -22,7 +22,7 @@ A documents management tool for education portals.
 WP Docs is a documents management plugin. You can manage user roles to restrict access to files, directory view, file types allowed for uploading. Nicely managed layouts with optional Bootstrap wrappers.
 
 = Tags =
-upload, download, library, files, breadcrumb
+documents, document library, file manager, folders, downloads
 
 = How it works? =
 [youtube https://youtu.be/k5bZqZ5dW30]
@@ -136,6 +136,11 @@ Use the browse button to select the plugin zip file that was downloaded, then cl
 20. File description instead of file name.
 
 == Changelog ==
+= 2.3.7 =
+* Improved: Short description rewritten to describe current features and kept under 150 characters.
+* Improved: Tags reduced to five relevant terms; the third-party product name was removed from the tags.
+* Updated: Plugin header description and readme description tags aligned with the new metadata.
+* Version bumped to 2.3.7.
 = 2.3.6 =
 * Security: Fixed authenticated (Contributor+) SQL Injection via the [wpdocs] shortcode 'orderby' and 'order' attributes (CVE-2026-120504). Reported by Wordfence PRISM.
 * Security: ORDER BY column and direction are now allow-listed (title, date, modified, name, ID, menu_order / ASC, DESC); all other values fall back to safe defaults.
@@ -386,6 +391,9 @@ Use the browse button to select the plugin zip file that was downloaded, then cl
 * Initial Release of WP Docs
 
 == Upgrade Notice ==
+= 2.3.7 =
+Metadata and listing update with no functional changes. Updating keeps the plugin page description and tags accurate.
+
 = 2.3.6 =
 Critical security release. Fixes an authenticated SQL Injection (CVE-2026-120504) in the [wpdocs] shortcode. Update immediately.
 
